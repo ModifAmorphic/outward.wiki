@@ -3,7 +3,7 @@
 
 Replaces the Outward's built in quickslots with a highly configurable one from this mod. The new Hotbar adds additional slots (referred to as action slots), multiple hotbars and even dividing a hotbar into multiple rows.  In addition, this mod enables moving of many UI elements in the base game and those added by Action UI.  There's also a new durability UI to display worn and broken equipment.
 
-## Configuration
+## Configuration Menus
 
 Action UI has many configuration options available. To view them, open the in game pause menu and click on the "Action UI" button. Configuration of Action UI is split between two menus, the main UI settings menu and the configure Hotbars menu.
 
@@ -14,6 +14,21 @@ The main Action UI menu contains settings for creating or editing profiles, enab
 
 ![Action UI Settings](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/MainSettingsMenu.png?raw=true)
 
+#### Profile
+Create, select or rename an existing profile with the profile setting options. A Profile contains all of the configuration changes that were made with Action UI.  This includes UI positioning, hotkeys, hotbar configuration and slot assignments in addition to all of the settings listed on the Main and Hotbar settings menus.
+
+##### Default Profile
+Action UI automatically creates a default "Profile 1" profile the first time the Action UI mod is ran. This profile can be renamed using the rename button ![Rename Button](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/RenameButton.png?raw=true). For starting out, this single default profile is all you'll need. A new profile can always be created later, which will carry over all the changes made to the first default profile.
+
+##### New Profile
+A New Profile can be created by selecting the "[New Profile]" option from the profile drop down. Upon selection of "[New Profile]", enter the name of profile you wish to be created. If you are unable to create a new profile, make sure your name meets [Windows File Naming Conventions](https://docs.microsoft.com/en-us/windows/win32/fileio/naming-a-file#naming-conventions). Creating a new profile saves all of the current changes, essentially making a copy of the existing profile as starting point. Any additional changes made will only be saved to the selected profile.
+
+##### Renaming a Profile
+Select the profile you wish to rename from the drop down, click the the rename button ![Rename Button](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/RenameButton.png?raw=true) and type in a new name. That's it. Like new profiles, renaming a profile must follow the same [Windows File Naming Conventions](https://docs.microsoft.com/en-us/windows/win32/fileio/naming-a-file#naming-conventions).
+
+#### Component Toggles
+- The "Action Slots (Restart)" option enables or disables Action UI's configurable Hotbars.  A **game restart** is required for this to take effect. Disabling enables Outward's built in Quick Slots.
+- "Durability Display" toggles the durability display on and off. No restart required.
 
 ## Add Hotbars, Action Slots (Quickslots), Set Hotkeys
   ![Hotbar Settings](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/HotbarSettingsView.png?raw=true)
