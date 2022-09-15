@@ -41,6 +41,9 @@ Setting | Description
 ![Hotbars Setting](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/HotbarsSetting.png?raw=true) | Multiple Hotbar setting. Increasing this value adds additional Hotbars that can be switched to using the next, previous or Hotbar Hotkeys.
 ![Hotbar Rows](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/HotbarRowsSetting.png?raw=true) | Adds an additional row of Action Slots to each row. Each row will contain the number of Action Slots configure with the Action Slots setting. For example, if "Action Slots" is 11 and "Hotbar Rows" is 2, then 2 rows of 11 Action Slots will be shown for each Hotbar.
 ![ActionSlots](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/ActionSlotsSetting.png?raw=true) | Adds an additional row of Action Slots to each row. Each row will contain the number of Action Slots configure with the Action Slots setting. For example, if "Action Slots" is 11 and "Hotbar Rows" is 2, then 2 rows of 11 Action Slots will be shown for each Hotbar.
+
+![Hotbar Example](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/Hotbar.png?raw=true)
+
 ### Set Hotkeys with a Click
   ![Hotkey Capture](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/HotbarCapture.png?raw=true)
 
