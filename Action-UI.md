@@ -81,6 +81,8 @@ The second method of assigning actions is to use Action UI's Action Viewer menu.
 
 ![Action Viewer](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/ActionViewer.png?raw=true)
 
+### Assign Action Slots Video
+[ ![Assign Actions YouTube Video](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/AssignActionSlotVideo.png?raw=true) ](https://youtu.be/nJT76DLFIqw)
 
 ***
 
@@ -90,3 +92,6 @@ Action Menu's includes a UI Positioning Mode that allows for many UI elements in
 ![UI Positioning Mode](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/UIPositioning.png?raw=true)
 
 Click the Reset Button ![Reset Button](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/ResetUIElement.png?raw=true) of an individual UI element to rest it back to it's original position.  To reset all UI Positions of all UI Elements, click the "Reset UI Positions" button [Reset UI Positions](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/ResetUI.png?raw=true) in the Action UI Settings Menu [Action UI Settings Menu](https://github.com/ModifAmorphic/outward/wiki/Action-UI#action-ui-settings).
+
+### UI Positioning Video
+[ ![UI Positioning YouTube Video](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/UIPositioningVideo.png?raw=true) ](https://youtu.be/zoY1qEdeATg)
