@@ -5,24 +5,15 @@ Replaces the Outward's built in quickslots with a highly configurable one from t
 
 ## Configuration
 
-Action UI has many configuration options available. To view them, open the in game pause menu and click on the "Action UI" button.
+Action UI has many configuration options available. To view them, open the in game pause menu and click on the "Action UI" button. Configuration of Action UI is split between two menus, the main UI settings menu and the configure Hotbars menu.
 
 ![Action UI Menu Button](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/PauseMenu.png?raw=true)
 
 ### Action UI Settings
-- Profile
+The main Action UI menu contains settings for creating or editing profiles, enabling or disabling Action Slots and Durability Components and moving or resetting UI positions as show below.
 
+![Action UI Settings](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/MainSettingsMenu.png?raw=true)
 
-&nbsp;
-- - - -
-&nbsp;
-
-## Create Profiles, Toggle components and Position UI Elements
-  ![Action UI Settings](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/MainSettingsMenu.png?raw=true)
-
-&nbsp;
-- - - -
-&nbsp;
 
 ## Add Hotbars, Action Slots (Quickslots), Set Hotkeys
   ![Hotbar Settings](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/HotbarSettingsView.png?raw=true)
