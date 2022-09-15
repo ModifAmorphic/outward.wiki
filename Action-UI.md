@@ -95,3 +95,19 @@ Click the Reset Button ![Reset Button](https://github.com/ModifAmorphic/outward/
 
 ### UI Positioning Video
 [ ![UI Positioning YouTube Video](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/UIPositioningVideo.png?raw=true) ](https://youtu.be/zoY1qEdeATg)
+
+***
+
+## Durability Display
+Action UI adds a display to track equipment durability without needing to examine each individual piece.
+
+![UI Positioning Mode](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/DurabilityDisplay.png?raw=true)
+
+Durability Threshold | Stat Potency | Color
+--- | --- | ---
+100% to 50% | 1.0x (100%) | Gray or Not Displayed
+50% to 25% | 0.8x (80%) | Yellow
+25% to 0% | 0.5x (50%) | Orange
+Broken (0%) | Broken (0%) | Red
+
+For more details on how durability works, consult the [Outward Wiki](https://outward.fandom.com/wiki/Equipment#Durability)
