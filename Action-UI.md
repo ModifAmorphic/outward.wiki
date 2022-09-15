@@ -44,6 +44,22 @@ Setting | Description
 
 ![Hotbar Example](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/Hotbar.png?raw=true)
 
+#### Show Cooldown Timer
+Enables a numeric countdown display for each Action Slot representing the time left before an action becomes available to use.
+- Precision Time shows the tenths decimal place if the time remaining is less than 10.
+
+#### Empty Slots
+Configures how an Action Slot is displayed if no action is assigned to it.
+Option | Image | Description
+--- | --- | ---
+Transparent | ![Transparent Action Slot](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/ActionSlotEmptyTransparent.png?raw=true)
+ | Empty Action Slots have a transparent background.
+Image | ![Empty Image Action Slot](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/ActionSlotEmptyImage.png?raw=true)
+ | A solid black image is shown as a placeholder in each empty Action Slot.
+ | Empty Action Slots have a transparent background.
+Hidden | N/A
+ | The Action Slot is hidden completely. To assign an action to a hidden slot, change this setting to either the Transparent or Image option and assign the action then switch back to Hidden.
+
 ### Set Hotkeys with a Click
   ![Hotkey Capture](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/HotbarCapture.png?raw=true)
 
