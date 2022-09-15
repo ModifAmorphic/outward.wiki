@@ -30,9 +30,17 @@ Select the profile you wish to rename from the drop down, click the the rename b
 - The "Action Slots (Restart)" option enables or disables Action UI's configurable Hotbars.  A **game restart** is required for this to take effect. Disabling enables Outward's built in Quick Slots.
 - "Durability Display" toggles the durability display on and off. No restart required.
 
-## Add Hotbars, Action Slots (Quickslots), Set Hotkeys
-  ![Hotbar Settings](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/HotbarSettingsView.png?raw=true)
+### Hotbar Settings
+Add multiple Hotbars, split a Hotbar into rows, add additional Action Slots (Quickslots), and configure Action Slot hotkeys and appearance.
 
+![Hotbar Settings](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/HotbarSettingsView.png?raw=true)
+
+#### Multiple Hotbars, Rows, Slots
+Setting | Description
+--- | ---
+![Hotbars Setting](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/HotbarsSetting.png?raw=true) | Multiple Hotbar setting. Increasing this value adds additional Hotbars that can be switched to using the next, previous or Hotbar Hotkeys.
+![Hotbar Rows](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/HotbarRowsSetting.png?raw=true) | Adds an additional row of Action Slots to each row. Each row will contain the number of Action Slots configure with the Action Slots setting. For example, if "Action Slots" is 11 and "Hotbar Rows" is 2, then 2 rows of 11 Action Slots will be shown for each Hotbar.
+![ActionSlots](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/ActionSlotsSetting.png?raw=true) | Adds an additional row of Action Slots to each row. Each row will contain the number of Action Slots configure with the Action Slots setting. For example, if "Action Slots" is 11 and "Hotbar Rows" is 2, then 2 rows of 11 Action Slots will be shown for each Hotbar.
 ### Set Hotkeys with a Click
   ![Hotkey Capture](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/HotbarCapture.png?raw=true)
 
