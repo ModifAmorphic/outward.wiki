@@ -101,7 +101,7 @@ Click the Reset Button ![Reset Button](https://github.com/ModifAmorphic/outward/
 ## Durability Display
 Action UI adds a display to track equipment durability without needing to examine each individual piece.
 
-![UI Positioning Mode](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/DurabilityDisplay.png?raw=true)
+![Durability Display](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/DurabilityDisplay.png?raw=true)
 
 Durability Threshold | Stat Potency | Color
 --- | --- | ---
