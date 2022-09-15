@@ -30,6 +30,8 @@ Select the profile you wish to rename from the drop down, click the the rename b
 - The "Action Slots (Restart)" option enables or disables Action UI's configurable Hotbars.  A **game restart** is required for this to take effect. Disabling enables Outward's built in Quick Slots.
 - "Durability Display" toggles the durability display on and off. No restart required.
 
+***
+
 ### Hotbar Settings
 Add multiple Hotbars, split a Hotbar into rows, add additional Action Slots (Quickslots), and configure Action Slot hotkeys and appearance.
 
@@ -56,17 +58,35 @@ Transparent | ![Transparent Action Slot](https://github.com/ModifAmorphic/outwar
 Image | ![Empty Image Action Slot](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/ActionSlotEmptyImage.png?raw=true) | A solid black image is shown as a placeholder in each empty Action Slot.
 Hidden | N/A | The Action Slot is hidden completely. To assign an action to a hidden slot, change this setting to either the Transparent or Image option and assign the action then switch back to Hidden.
 
-#### Hotkey Capture Mode
+#### Combat Mode
+Combat Mode disables the use of all extra Hotbars and Action Slots beyond the first Hotbar and 8 Action Slots whenever a character enters combat. If you wish to have all Action Slots available in and out of combat at all times, then disable this setting.
+
+Why does Combat mode exist? Outward is balanced around only having 8 actions available in combat, the 8 assignable Quick Slots in the base game.  This mode was created to maintain that balance while still allowing additional actions to be hotkeyed outside of combat.  Basically, this mode exists to alleviate some of the tedium of the digging around in the character menus to set traps, cast boons, deploy tents, campfires, cooking pots, etc outside of combat, which is one of my least favorite parts of Outward.
+
+***
+
+### Hotkey Capture Mode
 Hotkeys for switching Hotbars and triggering Action Slots are configured through Hotkey Capture Mode.  This mode is enabled by clicking the "Set Hotkeys button ![Set Hotkeys Button](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/SetHotkeys.png?raw=true) on the [Hotbar Settings](https://github.com/ModifAmorphic/outward/wiki/Action-UI#hotbar-settings) menu.  Once in this mode, simply click the Hotkey button you wish to change as shown below and press a key or mouse button you wish to assign. Switching an existing hotkey between mouse and keyboard is currently a little buggy. You may need to first clear the existing hotkey before assigning a new one.
 
 ![Hotkey Capture](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/HotbarCapture.png?raw=true)
 
-&nbsp;
-- - - -
-&nbsp;
+***
 
-## Drag Skills, Items from right from Inventory 
+## Assigning Actions / QuickSlots
+There are 2 ways to assign an action to an Action Slot.  The first is to open up Outward's inventory or skill menu and simply drag the item or skill to the desired slot. Not all items are slottable, so if you are unable assign an action to a slot this is probably why.  To clear an existing action from an Action Slot, right-click the slot.
+
 ![Drag and Drop to Action Slots](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/ActionSlotsDragging.png?raw=true)
 
-## Latest Release ${PACKAGE_VERSION}
-  - Dev Release
+The second method of assigning actions is to use Action UI's Action Viewer menu.  To open the viewer, first open up an Outward inventory (or any other menu that gives you a mouse pointer besides the pause menu.  Then click on the Action Slot you wish to assign.  The Action Viewer will be displayed with a list of tabs on the left to switch between different action categories.  Clicking on an action assigns that action the Action Slot.
+
+![Action Viewer](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/ActionViewer.png?raw=true)
+
+
+***
+
+## UI Positioning Mode
+Action Menu's includes a UI Positioning Mode that allows for many UI elements in Outward to be positioned by dragging and dropping them to wherever you want.  To enter UI Positioning Mode by clicking on the "Move UI Elements" ![Move UI Elements](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/MoveUIElements.png?raw=true) button in the Action UI Settings Menu [Action UI Settings Menu](https://github.com/ModifAmorphic/outward/wiki/Action-UI#action-ui-settings).
+
+![UI Positioning Mode](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/UIPositioning.png?raw=true)
+
+Click the Reset Button ![Reset Button](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/ResetUIElement.png?raw=true) of an individual UI element to rest it back to it's original position.  To reset all UI Positions of all UI Elements, click the "Reset UI Positions" button [Reset UI Positions](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/ResetUI.png?raw=true) in the Action UI Settings Menu [Action UI Settings Menu](https://github.com/ModifAmorphic/outward/wiki/Action-UI#action-ui-settings).
