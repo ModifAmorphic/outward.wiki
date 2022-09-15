@@ -52,16 +52,14 @@ Enables a numeric countdown display for each Action Slot representing the time l
 Configures how an Action Slot is displayed if no action is assigned to it.
 Option | Image | Description
 --- | --- | ---
-Transparent | ![Transparent Action Slot](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/ActionSlotEmptyTransparent.png?raw=true)
- | Empty Action Slots have a transparent background.
-Image | ![Empty Image Action Slot](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/ActionSlotEmptyImage.png?raw=true)
- | A solid black image is shown as a placeholder in each empty Action Slot.
- | Empty Action Slots have a transparent background.
-Hidden | N/A
- | The Action Slot is hidden completely. To assign an action to a hidden slot, change this setting to either the Transparent or Image option and assign the action then switch back to Hidden.
+Transparent | ![Transparent Action Slot](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/ActionSlotEmptyTransparent.png?raw=true) | Empty Action Slots have a transparent background.
+Image | ![Empty Image Action Slot](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/ActionSlotEmptyImage.png?raw=true) | A solid black image is shown as a placeholder in each empty Action Slot.
+Hidden | N/A | The Action Slot is hidden completely. To assign an action to a hidden slot, change this setting to either the Transparent or Image option and assign the action then switch back to Hidden.
 
-### Set Hotkeys with a Click
-  ![Hotkey Capture](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/HotbarCapture.png?raw=true)
+#### Hotkey Capture Mode
+Hotkeys for switching Hotbars and triggering Action Slots are configured through Hotkey Capture Mode.  This mode is enabled by clicking the "Set Hotkeys button ![Set Hotkeys Button](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/SetHotkeys.png?raw=true) on the [Hotbar Settings](https://github.com/ModifAmorphic/outward/wiki/Action-UI#hotbar-settings) menu.  Once in this mode, simply click the Hotkey button you wish to change as shown below and press a key or mouse button you wish to assign. Switching an existing hotkey between mouse and keyboard is currently a little buggy. You may need to first clear the existing hotkey before assigning a new one.
+
+![Hotkey Capture](https://github.com/ModifAmorphic/outward/blob/mods/actionui/ActionUI/Assets/ReadmeAssets/HotbarCapture.png?raw=true)
 
 &nbsp;
 - - - -
