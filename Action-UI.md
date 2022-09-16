@@ -66,7 +66,7 @@ Why does Combat mode exist? Outward is balanced around only having 8 actions ava
 ***
 
 ### Hotkey Capture Mode
-Hotkeys for switching Hotbars and triggering Action Slots are configured through Hotkey Capture Mode.  This mode is enabled by clicking the "Set Hotkeys button ![Set Hotkeys Button](https://github.com/ModifAmorphic/outward/blob/master/ActionUI/Assets/ReadmeAssets/SetHotkeys.png?raw=true) on the [Hotbar Settings](https://github.com/ModifAmorphic/outward/wiki/Action-UI#hotbar-settings) menu.  Once in this mode, simply click the Hotkey button you wish to change as shown below and press a key or mouse button you wish to assign. Switching an existing hotkey between mouse and keyboard is currently a little buggy. You may need to first clear the existing hotkey before assigning a new one.
+Hotkeys for switching Hotbars and triggering Action Slots are configured through Hotkey Capture Mode.  This mode is enabled by clicking the "Set Hotkeys button ![Set Hotkeys Button](https://github.com/ModifAmorphic/outward/blob/master/ActionUI/Assets/ReadmeAssets/SetHotkeys.png?raw=true) on the [Hotbar Settings](https://github.com/ModifAmorphic/outward/wiki/Action-UI#hotbar-settings) menu.  Once in this mode, simply click the Hotkey button you wish to change as shown below and press a key or mouse button you wish to assign.
 
 ![Hotkey Capture](https://github.com/ModifAmorphic/outward/blob/master/ActionUI/Assets/ReadmeAssets/HotbarCapture.png?raw=true)
 
