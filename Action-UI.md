@@ -72,6 +72,31 @@ Hotkeys for switching Hotbars and triggering Action Slots are configured through
 
 ***
 
+### Equipment Set Settings
+Configure various Equipment Set options, from allowing armor swaps in combat to equipping directly from the character's stash.
+
+![Equipment Set Settings](https://github.com/ModifAmorphic/outward/blob/master/ActionUI/Assets/ReadmeAssets/EquipmentSetSettingsView.png?raw=true)
+
+#### Use Armor Sets in combat
+Allows swapping of equipment sets while in combat.
+
+#### Skip weapon animations on equip
+Skips equipping and unequipping of main and off hand equipment.
+
+#### Equip Sets from Stash
+Armor or Weapon Sets will be equipped directly from the character's stash. Also makes items from the stash available in Outward's Equipment menu. Requires the character be in a town where a stash is present unless the "Stash available anywhere" option is enabled.
+
+##### Stash available anywhere
+"Equip Sets from Stash" enabled outside towns.
+
+#### Unequip Sets from Stash
+Armor or Weapon Sets will be unequipped directly to the character's stash. Equipment that is not assigned to an Armor or Weapon Set will not be sent to the character's stash however. Instead, it will be sent to the character's inventory. Requires the character be in a town where a stash is present unless the "Stash available anywhere" option is enabled.
+
+##### Stash available anywhere
+"Unequip Sets from Stash" enabled outside towns.
+
+***
+
 ## Assigning Actions / QuickSlots
 There are 2 ways to assign an action to an Action Slot.  The first is to open up Outward's inventory or skill menu and simply drag the item or skill to the desired slot. Not all items are slottable, so if you are unable assign an action to a slot this is probably why.  To clear an existing action from an Action Slot, right-click the slot.
 
@@ -83,6 +108,21 @@ The second method of assigning actions is to use Action UI's Action Viewer menu.
 
 ### Assign Action Slots Video
 [ ![Assign Actions YouTube Video](https://github.com/ModifAmorphic/outward/blob/master/ActionUI/Assets/ReadmeAssets/AssignActionSlotVideo.png?raw=true) ](https://youtu.be/nJT76DLFIqw)
+
+***
+
+## Equipment Sets
+Armor and Weapon Sets are managed using an addon to Outward's built in Equipment Menu, broken into a separate view for each. New equipment sets are created using the ![Add Button](https://github.com/ModifAmorphic/outward/blob/master/ActionUI/Assets/ReadmeAssets/AddButton.png?raw=true), which prompts for the name of the new set.  Sets can be renamed with the ![Rename Button](https://github.com/ModifAmorphic/outward/blob/master/ActionUI/Assets/ReadmeAssets/RenameButton.png?raw=true). Any existing set can be altered by first selecting it in the dropdown, changing gear in the equipment menu, and saving.  Delete simply deletes the existing set and the skill associated with it.
+
+![Equipment Sets Addon Menu](https://github.com/ModifAmorphic/outward/blob/master/ActionUI/Assets/ReadmeAssets/EquipmentSetsMenu.png?raw=true)
+
+### Icon Setting
+The Icon setting allows you to select which Equipment Icon should be shown as the Equipment Set Skill created for each set.
+
+### Equipment Set Skills
+Creating an Equipment set in the Equipment Menu also adds a corresponding Skill for the owning character. These skills can be found under Outward's Skills menu, in the Active Skills tab. Once added, these skills can be assigned to an Action Slot or one of Outward's Keyboard or Controller Quickslots. Equipment Set skills have an [Equipment Set Icon](https://github.com/ModifAmorphic/outward/blob/master/ActionUI/Assets/ReadmeAssets/EquipmentSetIcon.png?raw=true) icon in the bottom right corner to help distinguish them from other skills.
+
+![Equipment Set Skills](https://github.com/ModifAmorphic/outward/blob/master/ActionUI/Assets/ReadmeAssets/EquipmentSetSkills.png?raw=true)
 
 ***
 
