@@ -30,8 +30,6 @@ Select the profile you wish to rename from the drop down, click the the rename b
 - The "Action Slots (Restart)" option enables or disables Action UI's configurable Hotbars.  A **game restart** is required for this to take effect. Disabling enables Outward's built in Quick Slots.
 - "Durability Display" toggles the durability display on and off. No restart required.
 - "Equipment Sets" toggles Equipment Sets addon menu and skills.
-- "Craft from Stash" allows use of items in crafting menus directly from the character's stash.
-  - "Outside Towns" enables "Craft from Stash" anywhere.
 
 ***
 
@@ -97,6 +95,29 @@ Armor or Weapon Sets will be unequipped directly to the character's stash. Equip
 
 ##### Stash available anywhere
 "Unequip Sets from Stash" enabled outside towns.
+
+***
+
+### Stash Settings
+Configure stash usage while crafting, selling, equiping gear or in the character inventory menu.
+
+![Stash Settings](https://github.com/ModifAmorphic/outward/blob/master/ActionUI/Assets/ReadmeAssets/StashSettingsView.png?raw=true)
+
+#### Character inventory stash
+Stash is added to the bottom of the character inventory menu.  Also, items from the stash are included when selecting different gear in the equipment menu.
+
+#### Merchant Stash
+The stash is made available when selling or buying from a merchant.
+
+#### Craft from Stash
+Adds items from stash as available ingredients when a recipe or ingredient slot is selected.
+
+##### Stash available anywhere
+By default, Character Inventory, Merchant and Craft from Stash options only work inside towns where stashes exist, regardless of whether or not the character owns housing in the town. This option enables the stash from anywhere in the game. It is basically a cheat.
+
+##### Stash preserves food%
+Items in the stash have their decay amount reduced by the percentage provided. Valid range is 1-100%, where 100% completely prevent decay. (Food never decayed in the stash in Oldward)
+
 
 ***
 
